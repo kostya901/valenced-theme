@@ -1,0 +1,190 @@
+{
+  "name": "MD3 AMOLED Forest",
+  "description": "Material Design 3 dark green theme with pure AMOLED black background for Valenced",
+  "authors": [
+    {
+      "name": "Kostya",
+      "id": "0"
+    }
+  ],
+  "spec": 2,
+  "semanticColors": {
+    "BACKGROUND_PRIMARY": [
+      "#000000",
+      "#000000"
+    ],
+    "BACKGROUND_SECONDARY": [
+      "#0A0F0C",
+      "#0A0F0C"
+    ],
+    "BACKGROUND_SECONDARY_ALT": [
+      "#0F1713",
+      "#0F1713"
+    ],
+    "BACKGROUND_TERTIARY": [
+      "#050806",
+      "#050806"
+    ],
+    "BACKGROUND_ACCENT": [
+      "#1E3528",
+      "#1E3528"
+    ],
+    "BACKGROUND_FLOATING": [
+      "#0D1410",
+      "#0D1410"
+    ],
+    "BACKGROUND_MOBILE_PRIMARY": [
+      "#000000",
+      "#000000"
+    ],
+    "BACKGROUND_MOBILE_SECONDARY": [
+      "#0A0F0C",
+      "#0A0F0C"
+    ],
+    "BACKGROUND_MODIFIER_SELECTED": [
+      "#1B3024",
+      "#1B3024"
+    ],
+    "BACKGROUND_MODIFIER_ACTIVE": [
+      "#233E2E",
+      "#233E2E"
+    ],
+    "BACKGROUND_MODIFIER_HOVER": [
+      "#132219",
+      "#132219"
+    ],
+    "BACKGROUND_MODIFIER_ACCENT": [
+      "#1A2A21",
+      "#1A2A21"
+    ],
+    "CARD_PRIMARY_BG": [
+      "#0A0F0C",
+      "#0A0F0C"
+    ],
+    "CARD_SECONDARY_BG": [
+      "#0F1713",
+      "#0F1713"
+    ],
+    "CHAT_BACKGROUND": [
+      "#000000",
+      "#000000"
+    ],
+    "CHANNELTEXTAREA_BACKGROUND": [
+      "#0F1713",
+      "#0F1713"
+    ],
+    "HEADER_PRIMARY": [
+      "#E2F1E8",
+      "#E2F1E8"
+    ],
+    "HEADER_SECONDARY": [
+      "#A7C0B1",
+      "#A7C0B1"
+    ],
+    "TEXT_NORMAL": [
+      "#DCEAE1",
+      "#DCEAE1"
+    ],
+    "TEXT_MUTED": [
+      "#7E9788",
+      "#7E9788"
+    ],
+    "TEXT_LINK": [
+      "#7CDA9F",
+      "#7CDA9F"
+    ],
+    "INTERACTIVE_NORMAL": [
+      "#B3CBB9",
+      "#B3CBB9"
+    ],
+    "INTERACTIVE_HOVER": [
+      "#E2F1E8",
+      "#E2F1E8"
+    ],
+    "INTERACTIVE_ACTIVE": [
+      "#7CDA9F",
+      "#7CDA9F"
+    ],
+    "INTERACTIVE_MUTED": [
+      "#47594E",
+      "#47594E"
+    ],
+    "CHANNELS_DEFAULT": [
+      "#8EA898",
+      "#8EA898"
+    ],
+    "CHANNEL_ICON": [
+      "#8EA898",
+      "#8EA898"
+    ],
+    "STATUS_POSITIVE": [
+      "#7CDA9F",
+      "#7CDA9F"
+    ],
+    "STATUS_WARNING": [
+      "#E5C46B",
+      "#E5C46B"
+    ],
+    "STATUS_DANGER": [
+      "#FFB4AB",
+      "#FFB4AB"
+    ],
+    "REDESIGN_BUTTON_PRIMARY_BACKGROUND": [
+      "#7CDA9F",
+      "#7CDA9F"
+    ],
+    "REDESIGN_BUTTON_PRIMARY_TEXT": [
+      "#00391D",
+      "#00391D"
+    ],
+    "REDESIGN_BUTTON_SECONDARY_BACKGROUND": [
+      "#182920",
+      "#182920"
+    ],
+    "REDESIGN_BUTTON_SECONDARY_TEXT": [
+      "#CDE8D6",
+      "#CDE8D6"
+    ],
+    "REDESIGN_ACTIVITY_CARD_BACKGROUND": [
+      "#0A0F0C",
+      "#0A0F0C"
+    ],
+    "REDESIGN_CHANNEL_CATEGORY_NAME_TEXT": [
+      "#8EA898",
+      "#8EA898"
+    ],
+    "REDESIGN_CHANNEL_NAME_TEXT": [
+      "#DCEAE1",
+      "#DCEAE1"
+    ],
+    "BORDER_STRONG": [
+      "#23382C",
+      "#23382C"
+    ],
+    "BORDER_SUBTLE": [
+      "#14211A",
+      "#14211A"
+    ]
+  },
+  "rawColors": {
+    "PRIMARY_500": "#0A0F0C",
+    "PRIMARY_530": "#0F1713",
+    "PRIMARY_560": "#080C0A",
+    "PRIMARY_600": "#000000",
+    "PRIMARY_630": "#050806",
+    "PRIMARY_660": "#000000",
+    "PRIMARY_700": "#000000",
+    "PRIMARY_800": "#000000",
+    "BRAND_500": "#7CDA9F",
+    "BRAND_560": "#64C288",
+    "BRAND_600": "#4CA870",
+    "BRAND_360": "#9AE8B6",
+    "BRAND_260": "#BCEFD0",
+    "WHITE_500": "#E2F1E8"
+  },
+  "plus": {
+    "version": 0,
+    "iconpack": "rosiecord-plumpy",
+    "customOverlays": true
+  }
+}
